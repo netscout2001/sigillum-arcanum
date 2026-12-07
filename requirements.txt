@@ -1,4 +1,4 @@
-cryptography==50.0.2
+cryptography==51.0.1
 fido2==2.2.1
 pynacl==1.6.2
 reportlab==5.1.0
